@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Tech Simplified by Komal Rawaat — Learn SDET, Automation & DevOps through premium courses and 1:1 mentorship."
+  />
+  <title>Tech Simplified — Komal Rawaat | SDET & DevOps Mentor</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="Tech Simplified Home">
+        <span class="logo__primary">Tech <span class="logo__accent">Simplified</span></span>
+        <span class="logo__sub">LEARN · BUILD · GROW</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#hero" class="nav__link nav__link--active">Home</a>
+        <a href="#courses" class="nav__link">Courses</a>
+        <a href="#mentorship" class="nav__link">Mentorship</a>
+        <a href="#youtube" class="nav__link">YouTube</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="#mentorship" class="btn btn--gold header__cta">Book Mentorship</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav>
+      <a href="#hero" class="mobile-nav__link">Home</a>
+      <a href="#courses" class="mobile-nav__link">Courses</a>
+      <a href="#mentorship" class="mobile-nav__link">Mentorship</a>
+      <a href="#youtube" class="mobile-nav__link">YouTube</a>
+      <a href="#contact" class="mobile-nav__link">Contact</a>
+      <a href="#mentorship" class="btn btn--gold mobile-nav__cta">Book Mentorship</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__noise"></div>
+        <div class="hero__gradient-blob hero__gradient-blob--1"></div>
+        <div class="hero__gradient-blob hero__gradient-blob--2"></div>
+      </div>
+
+      <div class="container hero__layout">
+        <div class="hero__copy" id="heroCopy">
+          <p class="hero__eyebrow">
+            <span class="hero__eyebrow-dot"></span>
+            LEARN · BUILD · GROW
+          </p>
+
+          <h1 class="hero__headline">
+            Helping Engineers<br />
+            Become Industry-Ready<br />
+            <span class="hero__headline--gold">SDETs &amp; DevOps</span><br />
+            Professionals
+          </h1>
+
+          <p class="hero__desc">
+            Transforming ambitious engineers into automation and DevOps professionals through real-world frameworks, production-grade practices, and hands-on mentorship.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#courses" class="btn btn--gold hero__btn-primary">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M9 2L1 6l8 4 8-4-8-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M5 8v5c1.1.8 2.5 1.3 4 1.3s2.9-.5 4-1.3V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M17 6v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              Explore Courses
+            </a>
+
+            <a href="#mentorship" class="btn btn--outline-white hero__btn-sec">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <circle cx="6" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="13" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M1 16c0-2.8 2.2-5 5-5M9 13c.8-.4 1.9-.6 3-.6 3 0 5 2 5 4.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+              Book Mentorship
+            </a>
+
+            <a href="#youtube" class="btn btn--outline-white hero__btn-sec">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <rect x="1" y="3.5" width="16" height="11" rx="3" fill="#FF0000"/>
+                <path d="M7.5 7l4 2.5-4 2.5V7z" fill="white"/>
+              </svg>
+              Watch on YouTube
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual" id="heroVisual">
+          <div class="hero__photo-wrap">
+            <img
+              src="komal.png"
+              alt="Komal Rawaat — Tech Simplified founder"
+              class="hero__photo"
+              loading="eager"
+              fetchpriority="high"
+            />
+            <div class="hero__hero-brand">
+              <div class="hero__brand-name">Tech Simplified</div>
+              <div class="hero__brand-tag">LEARN · BUILD · GROW</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="container stats-strip__inner">
+          <div class="stat">
+            <div class="stat__icon stat__icon--red">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="1.5" y="4" width="21" height="16" rx="3.5" fill="#FF0000"/>
+                <path d="M9.5 8.5l5 3.5-5 3.5V8.5z" fill="white"/>
+              </svg>
+            </div>
+            <div class="stat__body">
+              <span class="stat__value" data-count="4" data-suffix="K+">0</span>
+              <span class="stat__label">YouTube Learners</span>
+            </div>
+          </div>
+
+          <div class="stat__divider"></div>
+
+          <div class="stat">
+            <div class="stat__icon stat__icon--gold">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2.5l2.5 5.5 6 .8-4.3 4.2 1 6-5.2-2.7L6.8 19l1-6L3.5 8.8l6-.8L12 2.5z" fill="#F59E0B"/>
+              </svg>
+            </div>
+            <div class="stat__body">
+              <span class="stat__value" data-count="3">0</span>
+              <span class="stat__label">Udemy Courses</span>
+            </div>
+          </div>
+
+          <div class="stat__divider"></div>
+
+          <div class="stat">
+            <div class="stat__icon stat__icon--green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke="#10B981" stroke-width="1.5"/>
+                <path d="M7 12l3.5 3.5 6.5-7" stroke="#10B981" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="stat__body">
+              <span class="stat__value stat__value--text">Tutorialspoint</span>
+              <span class="stat__label">Course in Review</span>
+            </div>
+          </div>
+
+          <div class="stat__divider"></div>
+
+          <div class="stat">
+            <div class="stat__icon stat__icon--purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="8" cy="8" r="3.5" stroke="#A78BFA" stroke-width="1.5"/>
+                <circle cx="16" cy="8" r="3.5" stroke="#A78BFA" stroke-width="1.5"/>
+                <path d="M2 20c0-3.3 2.7-5.5 6-5.5M11 18c1-.5 2.3-.8 3.5-.8C18 17.2 22 19.4 22 22" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="stat__body">
+              <span class="stat__value stat__value--text">1:1</span>
+              <span class="stat__label">Mentorship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="courses" id="courses">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header__left">
+            <h2 class="section-title">Popular Courses</h2>
+            <p class="section-sub">Practical, industry-focused courses to level up your skills.</p>
+          </div>
+          <a href="#courses" class="btn btn--outline-muted">
+            View All Courses
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M3 7h8M7.5 3.5l4 3.5-4 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card" data-aos>
+            <div class="course-card__thumb course-card__thumb--blue" style="background:#2b2357;">
+              <div class="thumb__pattern"></div>
+              <svg class="thumb__illo" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <rect x="10" y="10" width="48" height="36" rx="4" stroke="rgba(255,255,255,.55)" stroke-width="1.6"/>
+                <rect x="16" y="16" width="36" height="24" rx="2" fill="rgba(255,255,255,.07)"/>
+                <path d="M22 26l6 6-6 6" stroke="rgba(255,255,255,.75)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M36 32h12" stroke="rgba(255,255,255,.55)" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M34 46v8" stroke="rgba(255,255,255,.4)" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M26 54h16" stroke="rgba(255,255,255,.4)" stroke-width="1.6" stroke-linecap="round"/>
+                <circle cx="58" cy="52" r="14" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.3)" stroke-width="1.4"/>
+                <path d="M53 52l3.5 3.5 7.5-7" stroke="rgba(255,255,255,.85)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="course-card__body">
+              <span class="course-badge course-badge--udemy">Udemy</span>
+              <h3 class="course-card__title">SDET Automation Testing Course</h3>
+              <p class="course-card__desc">Learn automation testing from scratch to advanced with real-world frameworks.</p>
+              <a
+                href="https://www.udemy.com/course/java-selenium-webdriver-mastery-automation-testing/?couponCode=KEEPLEARNING"
+                class="btn btn--card-default"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Udemy
+                <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+                  <path d="M2.5 10.5L10.5 2.5M10.5 2.5H5M10.5 2.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="course-card" data-aos data-aos-delay="80">
+            <div class="course-card__thumb course-card__thumb--teal" style="background:#0f3444;">
+              <div class="thumb__pattern"></div>
+              <svg class="thumb__illo" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M18 48c-5 0-9-4-9-9 0-4.5 3.3-8.3 7.7-8.9C17.7 24.6 23.3 20 30 20c6.1 0 11.3 3.8 13.4 9.2C44.6 29 46 29 47 29c5 0 9 4 9 9s-4 9-9 9H18z" stroke="rgba(255,255,255,.5)" stroke-width="1.6" fill="rgba(255,255,255,.05)"/>
+                <text x="28" y="44" font-family="monospace" font-size="13" fill="rgba(255,255,255,.95)" font-weight="800" text-anchor="middle">API</text>
+                <circle cx="58" cy="50" r="11" stroke="rgba(255,255,255,.4)" stroke-width="1.4"/>
+                <circle cx="58" cy="50" r="4" stroke="rgba(255,255,255,.6)" stroke-width="1.4"/>
+                <path d="M58 36v4M58 60v4M44 50h4M68 50h4" stroke="rgba(255,255,255,.3)" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="course-card__body">
+              <span class="course-badge course-badge--udemy">Udemy</span>
+              <h3 class="course-card__title">API Testing Course</h3>
+              <p class="course-card__desc">Master API testing with Postman, REST Assured, automation and best practices.</p>
+              <a
+                href="https://www.udemy.com/course/rest-assured-api-automation-testing-with-java/?couponCode=KEEPLEARNING"
+                class="btn btn--card-default"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Udemy
+                <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+                  <path d="M2.5 10.5L10.5 2.5M10.5 2.5H5M10.5 2.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="course-card" data-aos data-aos-delay="160">
+            <div class="course-card__thumb course-card__thumb--navy" style="background:#192340;">
+              <div class="thumb__pattern"></div>
+              <svg class="thumb__illo" width="80" height="80" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <rect x="12" y="14" width="32" height="50" rx="4" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
+                <path d="M20 28h16M20 36h10M20 44h14M20 52h8" stroke="rgba(255,255,255,.4)" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="57" cy="40" r="14" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+                <circle cx="57" cy="40" r="5.5" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+                <path d="M57 24v4M57 52v4M41 40h4M69 40h4M45.4 28.4l2.8 2.8M63.8 46.8l2.8 2.8M45.4 51.6l2.8-2.8M63.8 33.2l2.8-2.8" stroke="rgba(255,255,255,.3)" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="course-card__body">
+              <span class="course-badge course-badge--udemy">Udemy</span>
+              <h3 class="course-card__title">Automation Interview Series – Basic to Advance</h3>
+              <p class="course-card__desc">Crack SDET automation interviews with practical scenarios, coding questions, and framework discussions.</p>
+              <a
+                href="https://www.udemy.com/course/real-basic-to-advanced-automation-interview-scenarios/"
+                class="btn btn--card-default"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Udemy
+                <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+                  <path d="M2.5 10.5L10.5 2.5M10.5 2.5H5M10.5 2.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="course-card" data-aos data-aos-delay="240">
+            <div class="course-card__thumb course-card__thumb--green" style="background:#0d2b1e;">
+              <div class="thumb__pattern"></div>
+              <div class="tp-brand">
+                <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+                  <circle cx="21" cy="21" r="19" stroke="rgba(255,255,255,.35)" stroke-width="1.4"/>
+                  <path d="M13 21c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="rgba(255,255,255,.8)" stroke-width="1.6" stroke-linecap="round"/>
+                  <circle cx="21" cy="21" r="3.5" fill="rgba(255,255,255,.95)"/>
+                </svg>
+                <span class="tp-brand__text">tutorialspoint</span>
+              </div>
+            </div>
+            <div class="course-card__body">
+              <span class="course-badge course-badge--tp">Tutorialspoint</span>
+              <h3 class="course-card__title">Software Testing Course</h3>
+              <p class="course-card__desc">Comprehensive course on software testing concepts, techniques and tools.</p>
+              <a
+                href="#"
+                class="btn btn--card-green"
+                aria-disabled="true"
+                onclick="return false;"
+              >
+                Coming Soon
+                <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+                  <path d="M2.5 10.5L10.5 2.5M10.5 2.5H5M10.5 2.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mentorship" id="mentorship">
+      <div class="container">
+        <div class="mentorship__card">
+          <div class="mentorship__left">
+            <div class="mentorship__heading-row">
+              <div class="mentorship__icon-wrap">
+                <svg width="52" height="52" viewBox="0 0 52 52" fill="none" aria-hidden="true">
+                  <circle cx="17" cy="15" r="7.5" stroke="#F59E0B" stroke-width="1.8"/>
+                  <circle cx="35" cy="15" r="7.5" stroke="#F59E0B" stroke-width="1.8"/>
+                  <path d="M3 43c0-7 6.3-12 14-12M24 40c2.2-1 4.7-1.7 7.5-1.7C39.3 38.3 49 43.2 49 48" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h2 class="mentorship__title">1:1 Mentorship</h2>
+                <p class="mentorship__sub">
+                  Personalized guidance to help you grow in your<br />
+                  SDET / DevOps journey and achieve your career goals.
+                </p>
+              </div>
+            </div>
+
+            <div class="mentorship__features">
+              <div class="mentorship__features-col">
+                <div class="feat"><span class="feat__check">✓</span>Career Guidance &amp; Roadmap</div>
+                <div class="feat"><span class="feat__check">✓</span>Interview Preparation</div>
+                <div class="feat"><span class="feat__check">✓</span>Automation Framework Design</div>
+              </div>
+              <div class="mentorship__features-col">
+                <div class="feat"><span class="feat__check">✓</span>SDET &amp; DevOps Guidance</div>
+                <div class="feat"><span class="feat__check">✓</span>Resume &amp; Profile Review</div>
+                <div class="feat"><span class="feat__check">✓</span>Real-world Problem Solving</div>
+              </div>
+            </div>
+
+            <a
+              href="https://topmate.io/komal_rawat01"
+              class="btn btn--gold btn--with-icon"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Mentorship on Topmate
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 12L12 2M12 2H5.5M12 2V8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="mentorship__right">
+            <div class="mentorship__quote">
+              <div class="quote__marks">&ldquo;&rdquo;</div>
+              <p class="quote__text">
+                The best investment<br />
+                you can make<br />
+                is in yourself.
+              </p>
+              <div class="quote__rule"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="youtube" id="youtube">
+      <div class="container">
+        <div class="youtube__card">
+          <div class="youtube__left">
+            <div class="youtube__yt-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="3" y="12" width="58" height="40" rx="10" fill="#FF0000"/>
+                <path d="M25 22l18 10-18 10V22z" fill="white"/>
+              </svg>
+            </div>
+            <div class="youtube__text">
+              <p class="youtube__eyebrow">WATCH &amp; LEARN</p>
+              <h2 class="youtube__title">Komal Tech Simplified</h2>
+              <p class="youtube__desc">
+                Subscribe to my YouTube channel for free tutorials on<br />
+                SDET, Automation, DevOps and Career Growth.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://www.youtube.com/@KomalTechSimplified"
+            class="btn btn--yt-outline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch on YouTube
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M2 12L12 2M12 2H5.5M12 2V8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col footer__col--brand">
+          <h3 class="footer__brand-title">About Tech Simplified</h3>
+          <p class="footer__brand-desc">
+            Tech Simplified by Komal Rawaat is your go-to place for practical learning in SDET, Automation, Testing and DevOps. Learn, build and grow with industry-relevant skills.
+          </p>
+
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@KomalTechSimplified" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect x="1" y="3" width="14" height="10" rx="2.5" fill="#FF0000"/>
+                <path d="M6 6l4 2.5L6 11V6z" fill="white"/>
+              </svg>
+            </a>
+
+            <a href="https://www.linkedin.com/in/komal-rawaat-39aa16202/?skipRedirect=true" class="footer__social" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect x=".5" y=".5" width="15" height="15" rx="2.5" stroke="rgba(255,255,255,.3)" stroke-width="1"/>
+                <rect x=".5" y=".5" width="15" height="15" rx="2.5" fill="rgba(255,255,255,.04)"/>
+                <path d="M4.5 6.5v5M4.5 4.5a.5.5 0 100 1 .5.5 0 000-1zM7.5 6.5v5M7.5 9c0-1.4.9-2.5 2-2.5s2 1.1 2 2.5v2.5" stroke="rgba(255,255,255,.7)" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </a>
+
+            <a href="https://topmate.io/komal_rawat01" class="footer__social" aria-label="Topmate" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <circle cx="8" cy="5.5" r="2.8" stroke="rgba(255,255,255,.65)" stroke-width="1.1"/>
+                <path d="M1.5 14c0-2.8 2.9-5 6.5-5s6.5 2.2 6.5 5" stroke="rgba(255,255,255,.65)" stroke-width="1.1" stroke-linecap="round"/>
+              </svg>
+            </a>
+
+            <a href="mailto:sdetacademychannel@gmail.com" class="footer__social" aria-label="Email">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect x=".5" y="3" width="15" height="10" rx="2" stroke="rgba(255,255,255,.65)" stroke-width="1.1"/>
+                <path d="M.5 5.5l7.5 5 7.5-5" stroke="rgba(255,255,255,.65)" stroke-width="1.1" stroke-linecap="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#mentorship">Mentorship</a></li>
+            <li><a href="#youtube">YouTube</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Courses</h4>
+          <ul class="footer__links">
+            <li><a href="https://www.udemy.com/course/java-selenium-webdriver-mastery-automation-testing/?couponCode=KEEPLEARNING" target="_blank" rel="noopener noreferrer">SDET Automation Testing Course</a></li>
+            <li><a href="https://www.udemy.com/course/rest-assured-api-automation-testing-with-java/?couponCode=KEEPLEARNING" target="_blank" rel="noopener noreferrer">API Testing Course</a></li>
+            <li><a href="https://www.udemy.com/course/real-basic-to-advanced-automation-interview-scenarios/" target="_blank" rel="noopener noreferrer">Automation Interview Series</a></li>
+            <li><a href="#" onclick="return false;">Tutorialspoint (Coming Soon)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col footer__col--form">
+          <h4 class="footer__col-title">Contact Me</h4>
+          <form class="contact-form" id="contactForm" novalidate data-endpoint="https://script.google.com/macros/s/AKfycbzkOkSxwL7YuIcKnTnIYk5NI_0k9zSwkaIP79-843ckjvAFBPqvpJrEUhXxIM3Nz3Sz/exec">
+            <div class="contact-form__row">
+              <input class="contact-form__input" type="text" id="cfName" placeholder="Name" required autocomplete="name" />
+              <input class="contact-form__input" type="email" id="cfEmail" placeholder="Email" required autocomplete="email" />
+            </div>
+            <textarea class="contact-form__input contact-form__textarea" id="cfMsg" placeholder="Message" rows="4" required></textarea>
+            <button type="submit" class="btn btn--gold btn--form-submit">
+              Send Message
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M1.5 7h11M8.5 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <p class="contact-form__success" id="formSuccess" aria-live="polite">
+              ✓ Message sent! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="footerYear"></span> Tech Simplified by Komal Rawaat. All rights reserved.</p>
+        <p class="footer__credit">Built with <span class="footer__heart">♥</span> to simplify tech learning.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+      <path d="M8 12V4M4 8l4-4 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
